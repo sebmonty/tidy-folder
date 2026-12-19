@@ -1,0 +1,35 @@
+# Local build products and IDE state
+.build*/
+.swiftpm/
+build/
+DerivedData/
+*.app/
+*.dSYM/
+Windows/bin/
+Windows/obj/
+xcuserdata/
+.DS_Store
+
+# Private exports, local state and diagnostics
+reports/
+Saved Scans/
+*.json
+*.jsonl
+*.csv
+*.log
+*.sqlite*
+*.db
+*.zip
+*.dmg
+*.partial
+.env*
+*.pem
+*.p12
+*.key
+*.mobileprovision
+*.png
+!Branding/TidyFolder.png
+*.jpg
+*.jpeg
+*.heic
+*.pdf
